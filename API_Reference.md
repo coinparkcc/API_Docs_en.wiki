@@ -327,11 +327,10 @@ index: 12345,       //random numbers, data type-int, unique identification for c
 body: {
     pair,           //Trading pairs, BIX_BTC, BIX_ETH, etc.
     account_type,   //Account type, 0-General Account, 1-Credit Account
-    order_type,     //Order type, 1-market price order, 2-limit price order
+    order_type,     //Order type, 2-limit price order
     order_side,     //Trade side, 1-buy, 2-sell
     price,          //Order Price
     amount,         //Order Amount
-    money,          //Order Value(required when order_type=1)
 }
 
 Return Results: 
@@ -386,7 +385,7 @@ Return Results:
                 "coin_symbol":"LTC",                    //Trading coin
                 "currency_symbol":"BTC",                //Pricing coin
                 "order_side":2,                         //Trade side, 1-buy, 2-sell
-                "order_type":2,                         //Order type, 1-market price order, 2-limit price order
+                "order_type":2,                         //Order type, 2-limit price order
                 "price":"0.00900000",                   //Entrusting order price, 0 for market price order
                 "amount":"1.00000000",                  //Entrusting order amount, 0 for market price buy order
                 "money":"0.00900000",                   //Entrusting order value, 0 for market price sell order
@@ -430,7 +429,7 @@ Return Results:
                 "coin_symbol":"LTC",                    //Trading coin
                 "currency_symbol":"BTC",                //Pricing coin
                 "order_side":2,                         //Trade side, 1-buy, 2-sell
-                "order_type":2,                         //Order type, 1-market price order, 2-limit price order
+                "order_type":2,                         //Order type, 2-limit price order
                 "price":"0.00900000",                   //Entrusting order amount, 0 for market price buy order
                 "amount":"1.00000000",                  //Entrusting order amount, 0 for market price buy order
                 "money":"0.00900000",                   //Entrusting order value, 0 for market price sell order
@@ -465,7 +464,7 @@ Return Results:
          "coin_symbol":"LTC",                    //Trading coin
          "currency_symbol":"BTC",                //Pricing coin
          "order_side":2,                         //Trade side, 1-buy, 2-sell
-         "order_type":2,                         //Order type, 1-market price order, 2-limit price order
+         "order_type":2,                         //Order type, 2-limit price order
          "price":"0.00900000",                   //Entrusting order amount, 0 for market price buy order
          "amount":"1.00000000",                  //Entrusting order amount, 0 for market price buy order
          "money":"0.00900000",                   //Entrusting order value, 0 for market price sell order
@@ -506,7 +505,7 @@ Return Results:
                 "coin_symbol":"LTC",                        //Trading coin
                 "currency_symbol":"BTC",                    //Pricing coin
                 "order_side":2,                             //Trade side, 1-buy, 2-sell
-                "order_type":2,                             //Order type, 1-market price order, 2-limit price order
+                "order_type":2,                             //Order type, 2-limit price order
                 "price":"0.00886500",                       //Traded Price
                 "amount":"1.00000000",                      //Traded Amount
                 "money":"0.00886500",                       //Traded value (displayed in pricing coin )
