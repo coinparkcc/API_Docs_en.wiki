@@ -329,7 +329,6 @@ body: {
     account_type,   //Account type, 0-General Account, 1-Credit Account
     order_type,     //Order type, 1-market price order, 2-limit price order
     order_side,     //Trade side, 1-buy, 2-sell
-    pay_bix,        //pay the trading fee with bix, 0-no, 1-yes
     price,          //Order Price
     amount,         //Order Amount
     money,          //Order Value(required when order_type=1)
