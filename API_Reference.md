@@ -332,7 +332,7 @@ body: {
     pay_bix,        //pay the trading fee with bix, 0-no, 1-yes
     price,          //Order Price
     amount,         //Order Amount
-    money,          //Order Value
+    money,          //Order Value(required when order_type=1)
 }
 
 Return Results: 
