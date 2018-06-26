@@ -326,7 +326,7 @@ cmd: "orderpending/trade",
 index: 12345,       //random numbers, data type-int, unique identification for certain cmd in batch requests
 body: {
     pair,           //Trading pairs, BIX_BTC, BIX_ETH, etc.
-    account_type,   //Account type, 0-General Account, 1-Credit Account
+    account_type,   //Account type, 0-General Account
     order_type,     //Order type, 2-limit price order
     order_side,     //Trade side, 1-buy, 2-sell
     price,          //Order Price
@@ -364,7 +364,7 @@ Request Parameters:
 cmd: "orderpending/orderPendingList"
 body: {
     [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account, 1-Credit Account
+    [account_type],   //Account type, 0-General Account
     page,             //Page number, starts from 1
     size              //Size
     [coin_symbol]     //Trading coin
@@ -381,7 +381,7 @@ Return Results:
             {
                 "id":159,
                 "createdAt": 1512756997000,
-                "account_type":0,                       //Account type, 0-General Account, 1-Credit Account
+                "account_type":0,                       //Account type, 0-General Account
                 "coin_symbol":"LTC",                    //Trading coin
                 "currency_symbol":"BTC",                //Pricing coin
                 "order_side":2,                         //Trade side, 1-buy, 2-sell
@@ -407,7 +407,7 @@ Request Parameters:
 cmd: "orderpending/pendingHistoryList"
 body: {
     [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account, 1-Credit Account
+    [account_type],   //Account type, 0-General Account
     page,             //Page number, starts from 1
     size              //Size
     [coin_symbol]     //Trading coin
@@ -425,7 +425,7 @@ Return Results:
             {
                 "id":159,
                 "createdAt": 1512756997000,
-                "account_type":0,                       //Account type, 0-General Account, 1-Credit Account
+                "account_type":0,                       //Account type, 0-General Account
                 "coin_symbol":"LTC",                    //Trading coin
                 "currency_symbol":"BTC",                //Pricing coin
                 "order_side":2,                         //Trade side, 1-buy, 2-sell
@@ -459,7 +459,7 @@ Return Results:
     "result":{
         "id":159,
          "createdAt": 1512756997000,
-         "account_type":0,                       //Account type, 0-General Account, 1-Credit Account
+         "account_type":0,                       //Account type, 0-General Account
          "pair":"LTC_BTC",                       //Trading Pairs
          "coin_symbol":"LTC",                    //Trading coin
          "currency_symbol":"BTC",                //Pricing coin
@@ -484,7 +484,7 @@ Request Parameters:
 cmd: "orderpending/orderHistoryList"
 body: {
     [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account, 1-Credit Account
+    [account_type],   //Account type, 0-General Account
     page,             //Page number, starts from 1
     size              //Size
     [coin_symbol]     //Trading coin
@@ -501,7 +501,7 @@ Return Results:
             {
                 "id":228,
                 "createdAt": 1512756997000,
-                "account_type":0,                           //Account type, 0-General Account, 1-Credit Account
+                "account_type":0,                           //Account type, 0-General Account
                 "coin_symbol":"LTC",                        //Trading coin
                 "currency_symbol":"BTC",                    //Pricing coin
                 "order_side":2,                             //Trade side, 1-buy, 2-sell
