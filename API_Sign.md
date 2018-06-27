@@ -29,8 +29,8 @@ PARAMS:
 Description:
 	apipath: api request path, for example, https://api.coinpark.cc/v1/user
 	cmds: the requested api parameters information
-		cmd: to request specific api path parameters, please consult the following list of cmd
-		body: the corresponding parameters of CMD, please consult the following list of cmd
+		cmd: to request specific api path parameters, please see API_Reference
+		body: the corresponding parameters of CMD, please see API_Reference
 	apikey: system generated apikey
 	sign: the md5 encrypted result of cmds by secret is used as the sign
 ```

@@ -4,32 +4,31 @@ POST API supports batch requests, the parameters specifications are as follows.
 
 ```
 {
-	cmds: [
-		{
-			cmd: 'v1/user',
-			body: {
-                            "name": "xxxx"
-			}
-		},
-		{
-			cmd: 'name2',
-			body: {
-				//params2
-			}
-		}，
-		......
-	]，
-	apikey:"**************",
-	sign:"**************"
+    cmds: [
+        {
+            cmd: 'v1/user',
+            body: {
+                "name": "xxxx"
+            }
+        },
+        {
+            cmd: 'path2',
+            body: {
+                //params2
+            }
+        }
+    ],
+    apikey: "**************",
+    sign: "**************"
 }
 ```
 ```
 Description:
 	cmds: api request list, supports batch requests (note: the data type must be string)
-        cmd: the name of certain api request
-	body: the specific parameters of certain api request
-        apikey: apikey applied on the CoinPark official website
-        sign: signature
+        cmd: to request specific api path parameters, please see API_Reference
+        body: the corresponding parameters of CMD, please see API_Reference
+    apikey: system generated apikey
+    sign: the md5 encrypted result of cmds by secret is used as the sign
 ```
 
 * Request Failure Return Format

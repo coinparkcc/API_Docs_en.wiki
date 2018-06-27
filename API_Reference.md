@@ -226,13 +226,17 @@ body: {
 Return Results: 
 {
     "result":{
+        "pair":"BIX_BTC",           //trading pair
         "buy":"0.00582132",         //Last bid price
+        "buy_amount":"1",           //last bid volume
         "high":"0.00778847",        //24h High
         "last":"0.00582156",        //Last Traded Price
         "low":"0.00540611",         //24h Low
         "sell":"0.00582152",        //Last ask price
+        "sell_amount":"1",          //last ask volume
         "timestamp":1510983122665,  //Time Stamp
         "vol":"70.50811953"         //24h Volume
+        "percent":"+10.02%"         //24h Change Rate
         "last_cny":"621.53",        //Last Traded Price (CNY)
         "last_usd":"93.93"          //Last Traded Price (USD)
     },
@@ -363,13 +367,13 @@ POST https://api.coinpark.cc/v1/orderpending
 Request Parameters: 
 cmd: "orderpending/orderPendingList"
 body: {
-    [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account
+    pair,             //Optional, Trading Pairs, compatible parameters
+    account_type,     //Optional, Account type, 0-General Account
     page,             //Page number, starts from 1
-    size              //Size
-    [coin_symbol]     //Trading coin
-    [currency_symbol] //Pricing coin
-    [order_side]      //Trade side, 1-buy, 2-sell
+    size,             //Size
+    account_type,     //Optional, Trading coin
+    currency_symbol,  //Optional, Pricing coin
+    order_side        //Optional, Trade side, 1-buy, 2-sell
 }
 
 Return Results: 
@@ -406,14 +410,14 @@ POST https://api.coinpark.cc/v1/orderpending
 Request Parameters: 
 cmd: "orderpending/pendingHistoryList"
 body: {
-    [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account
+    pair,             //Optional, Trading Pairs, compatible parameters
+    account_type,     //Optional, Account type, 0-General Account
     page,             //Page number, starts from 1
-    size              //Size
-    [coin_symbol]     //Trading coin
-    [currency_symbol] //Pricing coin
-    [order_side]      //Trade side, 1-buy, 2-sell
-    [hide_cancel]     //Hide cancelled orders, 0-no, 1-yes
+    size,             //Size
+    account_type,     //Optional, Trading coin
+    currency_symbol,  //Optional, Pricing coin
+    order_side,       //Optional, Trade side, 1-buy, 2-sell
+    hide_cancel       //Optional, Hide cancelled orders, 0-no, 1-yes
 }
 
 Return Results: 
@@ -483,13 +487,13 @@ POST https://api.coinpark.cc/v1/orderpending
 Request Parameters: 
 cmd: "orderpending/orderHistoryList"
 body: {
-    [pair],           //Trading Pairs, compatible parameters
-    [account_type],   //Account type, 0-General Account
+    pair,             //Optional, Trading Pairs, compatible parameters
+    account_type,     //Optional, Account type, 0-General Account
     page,             //Page number, starts from 1
-    size              //Size
-    [coin_symbol]     //Trading coin
-    [currency_symbol] //Pricing coin
-    [order_side]      //Trade side, 1-buy, 2-sell
+    size,             //Size
+    account_type,     //Optional, Trading coin
+    currency_symbol,  //Optional, Pricing coin
+    order_side        //Optional, Trade side, 1-buy, 2-sell
 }
 
 Return Results: 
