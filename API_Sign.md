@@ -3,13 +3,13 @@ Using the REST API for trading, assets inquiry and other operations, one needs t
 Speed limit policy: API requests 6 times per second.
 
 ### Apply for an apikey ###
-* Log in https://www.coinpark.cc/
+* Log in https://www.coinpark.com/
 * Personal center -> API management
 * Generate key and secret according to the prompt, and please keep them confidential
 
 ### Set the apikey operation permissions ###
 
-* Log in https://www.coinpark.cc/
+* Log in https://www.coinpark.com/
 * Personal center -> API management ->Settings
 * Set the apikey operation permissions
 
@@ -27,7 +27,7 @@ PARAMS:
 ```
 ```
 Description:
-	apipath: api request path, for example, https://api.coinpark.cc/v1/user
+	apipath: api request path, for example, https://api.coinpark.com/v1/user
 	cmds: the requested api parameters information
 		cmd: to request specific api path parameters, please see API_Reference
 		body: the corresponding parameters of CMD, please see API_Reference
