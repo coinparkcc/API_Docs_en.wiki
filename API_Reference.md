@@ -1,6 +1,6 @@
 ## Market Conditions Inquiry (apikey is not required)
 ### Network Test
-* GET https://api.coinpark.cc/v1/public?cmd=ping
+* GET https://api.coinpark.com/v1/public?cmd=ping
 ```
 Return Results:
 {
@@ -10,8 +10,8 @@ Return Results:
 ```
 
 ### Trading Pairs Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=pairList
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=pairList
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters:
 cmd: "api/pairList"
@@ -29,8 +29,8 @@ Return Results:
 }
 ```
 ### K Line Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=kline&pair=BIX_BTC&period=1min&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=kline&pair=BIX_BTC&period=1min&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters:
 cmd: "api/kline"
@@ -64,8 +64,8 @@ Return Results:
 }
 ```
 ### All Coins Market Quotes Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=marketAll
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=marketAll
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters: 
 cmd: "api/marketAll"
@@ -116,8 +116,8 @@ Return Results:
 }
 ```
 ### Single Coin Market Quotes Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=market&pair=BIX_BTC
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=market&pair=BIX_BTC
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters: 
 cmd: "api/market"
@@ -149,8 +149,8 @@ Return Results:
 }
 ```
 ### Market Depth Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=depth&pair=BIX_BTC&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=depth&pair=BIX_BTC&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters: 
 cmd: "api/depth"
@@ -182,8 +182,8 @@ Return Results:
 }
 ```
 ### Trading Records Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=deals&pair=BIX_BTC&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=deals&pair=BIX_BTC&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters: 
 cmd: "api/deals"
@@ -214,8 +214,8 @@ Return Results:
 }
 ```
 ### Market Ticker Inquiry
-* GET https://api.coinpark.cc/v1/mdata?cmd=ticker&pair=BIX_BTC
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=ticker&pair=BIX_BTC
+* POST https://api.coinpark.com/v1/mdata
 ```
 Request Parameters: 
 cmd: "api/ticker"
@@ -245,7 +245,7 @@ Return Results:
 ```
 ## User Assets Information Inquiry (apikey is required)
 ### General Account Assets
-POST https://api.coinpark.cc/v1/transfer
+POST https://api.coinpark.com/v1/transfer
 ```
 Request Parameters: 
 cmd: "transfer/assets"
@@ -298,7 +298,7 @@ Return Results:
 }
 ```
 ### Withdraw Information
-POST https://api.coinpark.cc/v1/transfer
+POST https://api.coinpark.com/v1/transfer
 ```
 Request Parameters: 
 cmd: "transfer/withdrawInfo",
@@ -323,7 +323,7 @@ Return Results:
 
 ## Order (apikey is required)
 ### Place an order
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/trade",
@@ -345,7 +345,7 @@ Return Results:
 }
 ```
 ### Cancel an order
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/cancelTrade"
@@ -362,7 +362,7 @@ Return Results:
 }
 ```
 ### Current Entrusting Order
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/orderPendingList"
@@ -405,7 +405,7 @@ Return Results:
 ```
 
 ### Entrusting Order History
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/pendingHistoryList"
@@ -450,7 +450,7 @@ Return Results:
 ```
 
 ### Entrusting Order Details
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/order"
@@ -482,7 +482,7 @@ Return Results:
 ```
 
 ### Trade Record Details
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 Request Parameters: 
 cmd: "orderpending/orderHistoryList"
